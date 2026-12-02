@@ -7,9 +7,9 @@
   "acceptedCandidates": 311,
   "rejectedCandidates": 726,
   "visualCheckedChannels": 79,
-  "publishedChannels": 220,
+  "publishedChannels": 223,
   "manualIncludedCandidates": 17,
-  "manualUpdatedAt": "2026-11-25T08:00:42+00:00",
+  "manualUpdatedAt": "2026-12-02T10:28:22+00:00",
   "manualInclusions": [
     {
       "name": "Golf Channel（捷克）",
@@ -269,11 +269,11 @@
     "央视·卫视": 33,
     "地方频道": 29,
     "港澳台": 6,
-    "高尔夫": 6,
+    "高尔夫": 7,
     "足球": 2,
     "综合体育": 6,
     "纪录片": 31,
-    "电影": 43,
+    "电影": 45,
     "电视剧·综艺": 33,
     "少儿动漫": 10,
     "国际新闻": 15,
@@ -290,164 +290,108 @@
     "temporarySignedOrUntrustedRelayIsRejected": true,
     "majorBrandFrameVerificationRequired": true
   },
-  "updatedAt": "2026-11-25T08:00:42+00:00",
+  "updatedAt": "2026-12-02T10:28:22+00:00",
   "lastExpansion": {
-    "generatedAt": "2026-11-25T08:00:42+00:00",
-    "scope": "仅追加用户确认的V52、V33、V31、V22、V25；既有215个频道全部原样保留，不删除、不替换、不把旧线路标为重新验证。",
-    "preservedExistingChannels": 215,
-    "newlyPublishedChannels": 5,
-    "testedNewCandidates": 5,
-    "shortlistedForSecondPass": 5,
-    "firstPassGood": 5,
-    "secondPassGood": 5,
-    "firstPassCompletedAt": "2026-11-25T07:52:20+00:00",
-    "secondPassCompletedAt": "2026-11-25T07:53:36+00:00",
-    "ordering": "仅在电影分类内追加：华语候选在前，强森电影随后，所有原频道相对顺序不变。",
+    "generatedAt": "2026-12-02T10:28:22+00:00",
+    "scope": "仅追加三条已确认的Reddit线索；原有频道全部保留。",
+    "preservedExistingChannels": 220,
+    "newlyPublishedChannels": 3,
+    "testedNewCandidates": 3,
+    "firstPassGood": 3,
+    "secondPassGood": 3,
+    "firstPassCompletedAt": "2026-12-02T17:42:32+08:00",
+    "secondPassCompletedAt": "2026-12-02T17:49:49+08:00",
+    "prepublishCheckedAt": "2026-12-02T18:25:34+08:00",
     "channels": [
       {
-        "id": "V52",
-        "name": "贺岁电影",
-        "group": "电影",
-        "url": "http://live.metshop.top/huya/11601971?cdn=alicdn",
-        "width": 1920,
-        "height": 1080,
+        "name": "30A Golf Kingdom (720p)",
+        "group": "高尔夫",
+        "url": "https://30a-tv.com/feeds/vidaa/golf.m3u8",
         "checks": [
           {
             "status": "GOOD",
-            "manifest_seconds": 1.023,
-            "throughput_bps": 16407936,
-            "speed_margin": null,
-            "width": 1920,
-            "height": 1080
+            "width": 1280,
+            "height": 720,
+            "speed_margin": 4.922,
+            "manifest_seconds": 1.267
           },
           {
             "status": "GOOD",
-            "manifest_seconds": 0.914,
-            "throughput_bps": 18347519,
-            "speed_margin": null,
-            "width": 1920,
-            "height": 1080
+            "width": 1280,
+            "height": 720,
+            "speed_margin": 5.724,
+            "manifest_seconds": 1.138
+          },
+          {
+            "status": "GOOD",
+            "width": 1280,
+            "height": 720,
+            "speed_margin": 5.458,
+            "manifest_seconds": 1.296
           }
         ],
-        "playbackSeconds": 29.8,
         "frameVerified": true,
-        "sourcePage": "https://github.com/vbskycn/iptv/blob/b4f844b09547a273b979132493550de8f9cdb2cd/tv/iptv4.m3u"
+        "discoveryPage": "https://www.reddit.com/r/iptvPlayerStream/comments/1xnqhqm/free_popular_iptv_playlist_how_to_get_iptvorg/"
       },
       {
-        "id": "V33",
-        "name": "狄仁杰电影",
+        "name": "Wu Tang Collection (720p)",
         "group": "电影",
-        "url": "https://live.metshop.top/huya/30080229",
-        "width": 1920,
-        "height": 818,
+        "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_channelId=99991745",
         "checks": [
           {
             "status": "GOOD",
-            "manifest_seconds": 1.134,
-            "throughput_bps": 14790080,
-            "speed_margin": null,
-            "width": 1920,
-            "height": 818
+            "width": 1280,
+            "height": 720,
+            "speed_margin": 5.163,
+            "manifest_seconds": 2.027
           },
           {
             "status": "GOOD",
-            "manifest_seconds": 2.959,
-            "throughput_bps": 5669074,
-            "speed_margin": null,
-            "width": 1920,
-            "height": 818
+            "width": 1280,
+            "height": 720,
+            "speed_margin": 2.201,
+            "manifest_seconds": 1.758
+          },
+          {
+            "status": "GOOD",
+            "width": 1280,
+            "height": 720,
+            "speed_margin": 5.057,
+            "manifest_seconds": 1.821
           }
         ],
-        "playbackSeconds": 29.84,
         "frameVerified": true,
-        "sourcePage": "https://github.com/vbskycn/iptv/blob/b4f844b09547a273b979132493550de8f9cdb2cd/tv/iptv4.m3u"
+        "discoveryPage": "https://www.reddit.com/r/iptvPlayerStream/comments/1xnqhqm/free_popular_iptv_playlist_how_to_get_iptvorg/"
       },
       {
-        "id": "V31",
-        "name": "枪战电影",
+        "name": "Cine Romantico (720p)",
         "group": "电影",
-        "url": "https://live.metshop.top/huya/21059579",
-        "width": 1280,
-        "height": 720,
+        "url": "https://d1si3n1st4nkgb.cloudfront.net/10502/88886011/hls/master.m3u8?ads.xumo_channelId=88886011",
         "checks": [
           {
             "status": "GOOD",
-            "manifest_seconds": 2.357,
-            "throughput_bps": 7116954,
-            "speed_margin": null,
             "width": 1280,
-            "height": 720
+            "height": 720,
+            "speed_margin": 1.742,
+            "manifest_seconds": 1.748
           },
           {
             "status": "GOOD",
-            "manifest_seconds": 0.993,
-            "throughput_bps": 16899954,
-            "speed_margin": null,
             "width": 1280,
-            "height": 720
-          }
-        ],
-        "playbackSeconds": 29.84,
-        "frameVerified": true,
-        "sourcePage": "https://github.com/vbskycn/iptv/blob/b4f844b09547a273b979132493550de8f9cdb2cd/tv/iptv4.m3u"
-      },
-      {
-        "id": "V22",
-        "name": "古天乐电影",
-        "group": "电影",
-        "url": "https://live.metshop.top/huya/29982675",
-        "width": 1280,
-        "height": 720,
-        "checks": [
-          {
-            "status": "GOOD",
-            "manifest_seconds": 5.35,
-            "throughput_bps": 3136070,
-            "speed_margin": null,
-            "width": 1280,
-            "height": 720
+            "height": 720,
+            "speed_margin": 2.211,
+            "manifest_seconds": 1.27
           },
           {
             "status": "GOOD",
-            "manifest_seconds": 6.857,
-            "throughput_bps": 2446555,
-            "speed_margin": null,
             "width": 1280,
-            "height": 720
+            "height": 720,
+            "speed_margin": 4.552,
+            "manifest_seconds": 1.821
           }
         ],
-        "playbackSeconds": 29.866667,
         "frameVerified": true,
-        "sourcePage": "https://github.com/vbskycn/iptv/blob/b4f844b09547a273b979132493550de8f9cdb2cd/tv/iptv4.m3u"
-      },
-      {
-        "id": "V25",
-        "name": "强森电影",
-        "group": "电影",
-        "url": "https://live.metshop.top/huya/21059581",
-        "width": 1280,
-        "height": 720,
-        "checks": [
-          {
-            "status": "GOOD",
-            "manifest_seconds": 5.162,
-            "throughput_bps": 3250001,
-            "speed_margin": null,
-            "width": 1280,
-            "height": 720
-          },
-          {
-            "status": "GOOD",
-            "manifest_seconds": 6.762,
-            "throughput_bps": 2481221,
-            "speed_margin": null,
-            "width": 1280,
-            "height": 720
-          }
-        ],
-        "playbackSeconds": 29.866667,
-        "frameVerified": true,
-        "sourcePage": "https://github.com/vbskycn/iptv/blob/b4f844b09547a273b979132493550de8f9cdb2cd/tv/iptv4.m3u"
+        "discoveryPage": "https://www.reddit.com/r/iptvPlayerStream/comments/1xnqhqm/free_popular_iptv_playlist_how_to_get_iptvorg/"
       }
     ]
   },

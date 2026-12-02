@@ -147,6 +147,8 @@ https://livetv.fastv.jp/channel_assembly/69607D5C725E103DDF9D/master.m3u8
 https://jmp2.uk/stvp-IT4200001D8
 #EXTINF:-1 tvg-id="hometv.919e73bd616cfb5e" tvg-name="Journal du Golf TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2000005YM_20260901T054500SQUARE.png" group-title="高尔夫",Journal du Golf TV
 https://jmp2.uk/stvp-FR2000005YM
+#EXTINF:-1 tvg-id="hometv.d313e121f9561556" tvg-name="30A Golf Kingdom (720p)" tvg-logo="https://i.imgur.com/Lv53nh4.png" group-title="高尔夫",30A Golf Kingdom (720p)
+https://30a-tv.com/feeds/vidaa/golf.m3u8
 #EXTINF:-1 tvg-id="hometv.c836e606dbd2b01e" tvg-name="FIFA+ United States (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="足球",FIFA+ United States (720p)
 https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="hometv.c7c08f88cb43d1ac" tvg-name="TOP BARÇA" tvg-logo="https://jp-epg-26f0ce.gitlab.io/logos/top_barca.png" group-title="足球",TOP BARÇA
@@ -311,6 +313,10 @@ https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b262
 https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
 #EXTINF:-1 tvg-id="hometv.153b56209f1f2eaa" tvg-name="Shubh Cinema TV (720p)" tvg-logo="https://i.imgur.com/RQhorAG.png" group-title="电影",Shubh Cinema TV (720p)
 https://d393sxaxig6bax.cloudfront.net/out/v1/589cf2cf44bf42bb941e817a2240d62e/index.m3u8
+#EXTINF:-1 tvg-id="hometv.72c51ac8823ee68b" tvg-name="Wu Tang Collection (720p)" tvg-logo="https://i.imgur.com/sz55sBl.png" group-title="电影",Wu Tang Collection (720p)
+https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_channelId=99991745
+#EXTINF:-1 tvg-id="hometv.044b30e6827fb67e" tvg-name="Cine Romantico (720p)" tvg-logo="https://i.imgur.com/FUrrDrb.png" group-title="电影",Cine Romantico (720p)
+https://d1si3n1st4nkgb.cloudfront.net/10502/88886011/hls/master.m3u8?ads.xumo_channelId=88886011
 #EXTINF:-1 tvg-id="hometv.d7d10bf966eae36b" tvg-name="父母爱情" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/电视剧.png" group-title="电视剧·综艺",父母爱情
 https://live.ottiptv.cc/yy/1354926650
 #EXTINF:-1 tvg-id="hometv.860e139a730f3965" tvg-name="仙剑奇侠传" tvg-logo="https://ghproxy.net/raw.githubusercontent.com/suxuang/myIPTV/main/img/仙剑奇侠传.png" group-title="电视剧·综艺",仙剑奇侠传
