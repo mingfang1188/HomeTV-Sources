@@ -7,9 +7,9 @@
   "acceptedCandidates": 311,
   "rejectedCandidates": 726,
   "visualCheckedChannels": 79,
-  "publishedChannels": 223,
+  "publishedChannels": 229,
   "manualIncludedCandidates": 17,
-  "manualUpdatedAt": "2026-12-02T10:28:22+00:00",
+  "manualUpdatedAt": "2026-12-27T15:15:21+00:00",
   "manualInclusions": [
     {
       "name": "Golf Channel（捷克）",
@@ -273,7 +273,7 @@
     "足球": 2,
     "综合体育": 6,
     "纪录片": 31,
-    "电影": 45,
+    "电影": 51,
     "电视剧·综艺": 33,
     "少儿动漫": 10,
     "国际新闻": 15,
@@ -290,108 +290,240 @@
     "temporarySignedOrUntrustedRelayIsRejected": true,
     "majorBrandFrameVerificationRequired": true
   },
-  "updatedAt": "2026-12-02T10:28:22+00:00",
+  "updatedAt": "2026-12-27T15:15:21+00:00",
   "lastExpansion": {
-    "generatedAt": "2026-12-02T10:28:22+00:00",
-    "scope": "仅追加三条已确认的Reddit线索；原有频道全部保留。",
-    "preservedExistingChannels": 220,
-    "newlyPublishedChannels": 3,
-    "testedNewCandidates": 3,
-    "firstPassGood": 3,
-    "secondPassGood": 3,
-    "firstPassCompletedAt": "2026-12-02T17:42:32+08:00",
-    "secondPassCompletedAt": "2026-12-02T17:49:49+08:00",
-    "prepublishCheckedAt": "2026-12-02T18:25:34+08:00",
+    "generatedAt": "2026-12-27T15:15:21+00:00",
+    "scope": "新增六条经用户确认的电影轮播，原223个频道全部保留，包括沈腾电影。原频道不计入本次复测。",
+    "preservedExistingChannels": 223,
+    "newlyPublishedChannels": 6,
+    "testedNewCandidates": 6,
+    "firstPassGood": 6,
+    "secondPassGood": 6,
+    "firstPassCompletedAt": "2026-12-27T14:16:20+00:00",
+    "secondPassCompletedAt": "2026-12-27T14:17:50+00:00",
+    "prepublishCheckedAt": "2026-12-27T15:14:24+00:00",
     "channels": [
       {
-        "name": "30A Golf Kingdom (720p)",
-        "group": "高尔夫",
-        "url": "https://30a-tv.com/feeds/vidaa/golf.m3u8",
+        "name": "电影八点档",
+        "group": "电影",
+        "url": "http://live.metshop.top/huya/880261?cdn=alicdn",
+        "width": 1920,
+        "height": 800,
+        "id": "R38",
         "checks": [
           {
+            "width": 1920,
+            "height": 1080,
             "status": "GOOD",
-            "width": 1280,
-            "height": 720,
-            "speed_margin": 4.922,
-            "manifest_seconds": 1.267
+            "throughput_bps": 3284309,
+            "manifest_seconds": 5.108,
+            "speed_margin": null
           },
           {
+            "width": 1920,
+            "height": 1080,
             "status": "GOOD",
-            "width": 1280,
-            "height": 720,
-            "speed_margin": 5.724,
-            "manifest_seconds": 1.138
+            "throughput_bps": 8166430,
+            "manifest_seconds": 2.054,
+            "speed_margin": null
           },
           {
+            "width": 1920,
+            "height": 800,
             "status": "GOOD",
-            "width": 1280,
-            "height": 720,
-            "speed_margin": 5.458,
-            "manifest_seconds": 1.296
+            "throughput_bps": 9977257,
+            "manifest_seconds": 1.682,
+            "speed_margin": null
           }
         ],
         "frameVerified": true,
-        "discoveryPage": "https://www.reddit.com/r/iptvPlayerStream/comments/1xnqhqm/free_popular_iptv_playlist_how_to_get_iptvorg/"
+        "playbackSeconds": 29.916667,
+        "sourcePage": "https://www.huya.com/880261"
       },
       {
-        "name": "Wu Tang Collection (720p)",
+        "name": "港片喜剧",
         "group": "电影",
-        "url": "https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_channelId=99991745",
+        "url": "http://live.metshop.top/huya/11342423?cdn=alicdn",
+        "width": 1280,
+        "height": 720,
+        "id": "R43",
         "checks": [
           {
-            "status": "GOOD",
             "width": 1280,
             "height": 720,
-            "speed_margin": 5.163,
-            "manifest_seconds": 2.027
+            "status": "GOOD",
+            "throughput_bps": 9165517,
+            "manifest_seconds": 1.83,
+            "speed_margin": null
           },
           {
-            "status": "GOOD",
             "width": 1280,
             "height": 720,
-            "speed_margin": 2.201,
-            "manifest_seconds": 1.758
+            "status": "GOOD",
+            "throughput_bps": 9551574,
+            "manifest_seconds": 1.756,
+            "speed_margin": null
           },
           {
-            "status": "GOOD",
             "width": 1280,
             "height": 720,
-            "speed_margin": 5.057,
-            "manifest_seconds": 1.821
+            "status": "GOOD",
+            "throughput_bps": 2706897,
+            "manifest_seconds": 6.198,
+            "speed_margin": null
           }
         ],
         "frameVerified": true,
-        "discoveryPage": "https://www.reddit.com/r/iptvPlayerStream/comments/1xnqhqm/free_popular_iptv_playlist_how_to_get_iptvorg/"
+        "playbackSeconds": 29.666667,
+        "sourcePage": "https://www.huya.com/11342423"
       },
       {
-        "name": "Cine Romantico (720p)",
+        "name": "玄幻剧场",
         "group": "电影",
-        "url": "https://d1si3n1st4nkgb.cloudfront.net/10502/88886011/hls/master.m3u8?ads.xumo_channelId=88886011",
+        "url": "https://live.metshop.top/huya/11342414",
+        "width": 1920,
+        "height": 1080,
+        "id": "R36",
         "checks": [
           {
+            "width": 1920,
+            "height": 1080,
             "status": "GOOD",
-            "width": 1280,
-            "height": 720,
-            "speed_margin": 1.742,
-            "manifest_seconds": 1.748
+            "throughput_bps": 4900341,
+            "manifest_seconds": 3.424,
+            "speed_margin": null
           },
           {
+            "width": 1920,
+            "height": 1080,
             "status": "GOOD",
-            "width": 1280,
-            "height": 720,
-            "speed_margin": 2.211,
-            "manifest_seconds": 1.27
+            "throughput_bps": 14103172,
+            "manifest_seconds": 1.19,
+            "speed_margin": null
           },
           {
+            "width": 1920,
+            "height": 1080,
             "status": "GOOD",
-            "width": 1280,
-            "height": 720,
-            "speed_margin": 4.552,
-            "manifest_seconds": 1.821
+            "throughput_bps": 22076754,
+            "manifest_seconds": 0.76,
+            "speed_margin": null
           }
         ],
         "frameVerified": true,
-        "discoveryPage": "https://www.reddit.com/r/iptvPlayerStream/comments/1xnqhqm/free_popular_iptv_playlist_how_to_get_iptvorg/"
+        "playbackSeconds": 29.64,
+        "sourcePage": "https://www.huya.com/11342414"
+      },
+      {
+        "name": "黄渤电影",
+        "group": "电影",
+        "url": "https://live.metshop.top/huya/11352876",
+        "width": 1280,
+        "height": 720,
+        "id": "R49",
+        "checks": [
+          {
+            "width": 1280,
+            "height": 720,
+            "status": "GOOD",
+            "throughput_bps": 3870888,
+            "manifest_seconds": 4.334,
+            "speed_margin": null
+          },
+          {
+            "width": 1280,
+            "height": 720,
+            "status": "GOOD",
+            "throughput_bps": 4485214,
+            "manifest_seconds": 3.741,
+            "speed_margin": null
+          },
+          {
+            "width": 1280,
+            "height": 720,
+            "status": "GOOD",
+            "throughput_bps": 3998517,
+            "manifest_seconds": 4.196,
+            "speed_margin": null
+          }
+        ],
+        "frameVerified": true,
+        "playbackSeconds": 29.6,
+        "sourcePage": "https://www.huya.com/11352876"
+      },
+      {
+        "name": "李连杰电影",
+        "group": "电影",
+        "url": "https://live.metshop.top/huya/11342390",
+        "width": 1280,
+        "height": 720,
+        "id": "R34",
+        "checks": [
+          {
+            "width": 1280,
+            "height": 720,
+            "status": "GOOD",
+            "throughput_bps": 3235993,
+            "manifest_seconds": 5.185,
+            "speed_margin": null
+          },
+          {
+            "width": 1280,
+            "height": 720,
+            "status": "GOOD",
+            "throughput_bps": 3028786,
+            "manifest_seconds": 5.539,
+            "speed_margin": null
+          },
+          {
+            "width": 1280,
+            "height": 720,
+            "status": "GOOD",
+            "throughput_bps": 4475839,
+            "manifest_seconds": 3.748,
+            "speed_margin": null
+          }
+        ],
+        "frameVerified": true,
+        "playbackSeconds": 29.64,
+        "sourcePage": "https://www.huya.com/11342390"
+      },
+      {
+        "name": "谍战电影",
+        "group": "电影",
+        "url": "https://live.metshop.top/huya/21059585",
+        "width": 1280,
+        "height": 720,
+        "id": "R48",
+        "checks": [
+          {
+            "width": 1280,
+            "height": 720,
+            "status": "GOOD",
+            "throughput_bps": 4017549,
+            "manifest_seconds": 4.176,
+            "speed_margin": null
+          },
+          {
+            "width": 1280,
+            "height": 720,
+            "status": "GOOD",
+            "throughput_bps": 3918970,
+            "manifest_seconds": 4.281,
+            "speed_margin": null
+          },
+          {
+            "width": 1280,
+            "height": 720,
+            "status": "GOOD",
+            "throughput_bps": 3095302,
+            "manifest_seconds": 5.42,
+            "speed_margin": null
+          }
+        ],
+        "frameVerified": true,
+        "playbackSeconds": 29.633333,
+        "sourcePage": "https://www.huya.com/21059585"
       }
     ]
   },

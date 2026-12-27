@@ -4795,5 +4795,119 @@
     "qualityApproved": true,
     "width": 1280,
     "height": 720
+  },
+  "358b19059408377a148ab6804ca815ae5508b4a35d77523a3c23d100dfe2f1b3": {
+    "name": "电影八点档",
+    "group": "电影",
+    "url": "http://live.metshop.top/huya/880261?cdn=alicdn",
+    "width": 1920,
+    "height": 800,
+    "status": "GOOD",
+    "failures": 0,
+    "checkedAt": "2026-12-27T15:14:24+00:00",
+    "published": true,
+    "addedByUserAt": "2026-12-27T15:15:21+00:00",
+    "selectionId": "R38",
+    "reviewPassStatuses": [
+      "GOOD",
+      "GOOD",
+      "GOOD"
+    ],
+    "qualityApproved": true
+  },
+  "68fedba7607090d6032e53f01c0f8990ca473a1d421f2d3298be21a0d2788609": {
+    "name": "港片喜剧",
+    "group": "电影",
+    "url": "http://live.metshop.top/huya/11342423?cdn=alicdn",
+    "width": 1280,
+    "height": 720,
+    "status": "GOOD",
+    "failures": 0,
+    "checkedAt": "2026-12-27T15:14:24+00:00",
+    "published": true,
+    "addedByUserAt": "2026-12-27T15:15:21+00:00",
+    "selectionId": "R43",
+    "reviewPassStatuses": [
+      "GOOD",
+      "GOOD",
+      "GOOD"
+    ],
+    "qualityApproved": true
+  },
+  "280e6d6a898bf228b3ba8f561b772a86c8d195cb205f7b7c9150b5b22843b052": {
+    "name": "玄幻剧场",
+    "group": "电影",
+    "url": "https://live.metshop.top/huya/11342414",
+    "width": 1920,
+    "height": 1080,
+    "status": "GOOD",
+    "failures": 0,
+    "checkedAt": "2026-12-27T15:14:24+00:00",
+    "published": true,
+    "addedByUserAt": "2026-12-27T15:15:21+00:00",
+    "selectionId": "R36",
+    "reviewPassStatuses": [
+      "GOOD",
+      "GOOD",
+      "GOOD"
+    ],
+    "qualityApproved": true
+  },
+  "663d3af37bbd422952600918b4051c590b9d71c37faa7bd9fcc366fda08dbae2": {
+    "name": "黄渤电影",
+    "group": "电影",
+    "url": "https://live.metshop.top/huya/11352876",
+    "width": 1280,
+    "height": 720,
+    "status": "GOOD",
+    "failures": 0,
+    "checkedAt": "2026-12-27T15:14:24+00:00",
+    "published": true,
+    "addedByUserAt": "2026-12-27T15:15:21+00:00",
+    "selectionId": "R49",
+    "reviewPassStatuses": [
+      "GOOD",
+      "GOOD",
+      "GOOD"
+    ],
+    "qualityApproved": true
+  },
+  "3728bb769c7417550df3d555b588675d7e4ac6d244f59b48bc3ecb94366a7be9": {
+    "name": "李连杰电影",
+    "group": "电影",
+    "url": "https://live.metshop.top/huya/11342390",
+    "width": 1280,
+    "height": 720,
+    "status": "GOOD",
+    "failures": 0,
+    "checkedAt": "2026-12-27T15:14:24+00:00",
+    "published": true,
+    "addedByUserAt": "2026-12-27T15:15:21+00:00",
+    "selectionId": "R34",
+    "reviewPassStatuses": [
+      "GOOD",
+      "GOOD",
+      "GOOD"
+    ],
+    "qualityApproved": true
+  },
+  "61051d7f5a4b9b040c7a288338a17f25f884416c05b24e136813a4765d598b66": {
+    "name": "谍战电影",
+    "group": "电影",
+    "url": "https://live.metshop.top/huya/21059585",
+    "width": 1280,
+    "height": 720,
+    "status": "GOOD",
+    "failures": 0,
+    "checkedAt": "2026-12-27T15:14:24+00:00",
+    "published": true,
+    "addedByUserAt": "2026-12-27T15:15:21+00:00",
+    "selectionId": "R48",
+    "reviewPassStatuses": [
+      "GOOD",
+      "GOOD",
+      "GOOD"
+    ],
+    "qualityApproved": true
   }
 }
