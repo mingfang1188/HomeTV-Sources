@@ -4245,13 +4245,15 @@
     "status": "GOOD",
     "failures": 0,
     "checkedAt": "2026-10-02T15:56:52+00:00",
-    "published": true,
+    "published": false,
     "reason": "",
     "reviewPassStatuses": [
       "GOOD",
       "GOOD",
       "GOOD"
-    ]
+    ],
+    "removedByUserAt": "2026-12-27T15:16:32+00:00",
+    "removalReason": "上游改播美剧，频道名称与实际内容不符。用户确认下架。"
   },
   "c6064c95af7b61e11875b48a30b90105d9bafbe1a30ae88e7dd186de70bbccfb": {
     "name": "狄仁杰电影",

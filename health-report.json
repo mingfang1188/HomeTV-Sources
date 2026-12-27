@@ -7,9 +7,9 @@
   "acceptedCandidates": 311,
   "rejectedCandidates": 726,
   "visualCheckedChannels": 79,
-  "publishedChannels": 229,
+  "publishedChannels": 228,
   "manualIncludedCandidates": 17,
-  "manualUpdatedAt": "2026-12-27T15:15:21+00:00",
+  "manualUpdatedAt": "2026-12-27T15:16:32+00:00",
   "manualInclusions": [
     {
       "name": "Golf Channel（捷克）",
@@ -273,7 +273,7 @@
     "足球": 2,
     "综合体育": 6,
     "纪录片": 31,
-    "电影": 51,
+    "电影": 50,
     "电视剧·综艺": 33,
     "少儿动漫": 10,
     "国际新闻": 15,
@@ -290,11 +290,11 @@
     "temporarySignedOrUntrustedRelayIsRejected": true,
     "majorBrandFrameVerificationRequired": true
   },
-  "updatedAt": "2026-12-27T15:15:21+00:00",
+  "updatedAt": "2026-12-27T15:16:32+00:00",
   "lastExpansion": {
     "generatedAt": "2026-12-27T15:15:21+00:00",
-    "scope": "新增六条经用户确认的电影轮播，原223个频道全部保留，包括沈腾电影。原频道不计入本次复测。",
-    "preservedExistingChannels": 223,
+    "scope": "新增六条经用户确认的电影轮播；随后按用户决定移除原沈腾电影，其他旧频道保留。仅复测新增线路。",
+    "preservedExistingChannels": 222,
     "newlyPublishedChannels": 6,
     "testedNewCandidates": 6,
     "firstPassGood": 6,
@@ -524,6 +524,15 @@
         "frameVerified": true,
         "playbackSeconds": 29.633333,
         "sourcePage": "https://www.huya.com/21059585"
+      }
+    ],
+    "removed": [
+      {
+        "name": "沈腾电影",
+        "group": "电影",
+        "url": "https://live.metshop.top/huya/11601968",
+        "removedAt": "2026-12-27T15:16:32+00:00",
+        "reason": "上游改播美剧，频道名称与实际内容不符。用户确认下架。"
       }
     ]
   },

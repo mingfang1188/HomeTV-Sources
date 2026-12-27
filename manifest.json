@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.27.1515",
-  "updatedAt": "2026-12-27T15:15:21+00:00",
-  "channelCount": 229,
-  "sha256": "223f6a25e7df71b63350f3b22deb52645631d0143c8e46ca5dcb0f4196f5c791",
+  "version": "2026.12.27.1516",
+  "updatedAt": "2026-12-27T15:16:32+00:00",
+  "channelCount": 228,
+  "sha256": "a5a4c6bed8d2452ca3a0dbc88a05238888fa841ae80e1fdccaa23653204cb389",
   "playlistUrl": "https://mingfang1188.github.io/HomeTV-Sources/curated.m3u",
   "groups": {
     "央视·卫视": 33,
@@ -12,7 +12,7 @@
     "足球": 2,
     "综合体育": 6,
     "纪录片": 31,
-    "电影": 51,
+    "电影": 50,
     "电视剧·综艺": 33,
     "少儿动漫": 10,
     "国际新闻": 15,
